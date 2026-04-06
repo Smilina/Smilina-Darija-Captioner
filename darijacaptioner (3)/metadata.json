@@ -1,0 +1,5 @@
+{
+  "name": "DarijaCaptioner",
+  "description": "KI-gestützte Generierung von marokkanischen Darija-Untertiteln (SRT) für Videos.",
+  "requestFramePermissions": []
+}
